@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">WeatherChallenge</string>
+    <string name="mi_location">Mi ubicación</string>
+    <string name="loading">Cargando…</string>
+    <string name="network_error">Error de red</string>
+    <string name="error_http">Error HTTP %1$d</string>
+    <string name="data_error">Error de datos</string>
+    <string name="unknown_error">Error desconocido</string>
+    <string name="incomplete_data_error">Datos incompletos</string>
+    <string name="location_not_active_error">Ubicación desactivada</string>
+    <string name="location_permissions_denied_error">Permisos de ubicación denegados</string>
+    <string name="sunset">Anochece</string>
+    <string name="sunrise">Amanece</string>
+    <string name="sunset_title">Puesta de sol</string>
+    <string name="wind_title">Viento</string>
+    <string name="wind">Viento</string>
+    <string name="wind_streak">Rachas</string>
+</resources>
