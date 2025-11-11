@@ -42,19 +42,19 @@ class WeatherViewModelTest {
         vm.uiState.test {
             vm.load(-0.85, 41.72)
 
-            // 1) Estado inicial (loading = false)
-            awaitItem()
-            // 2) Loading
+            awaitItem() // inicial
             val loading = awaitItem()
             assertTrue(loading.loading)
-            // 3) Success
+
             val success = awaitItem()
             assertEquals("Buur Gaabo", success.data?.city)
-            assertTrue(success.error == null)
+            assertEquals(WeatherError.None, success.error)   // <-- fix
+            assertTrue(!success.loading)
 
             cancelAndIgnoreRemainingEvents()
         }
     }
+
 
     @Test
     fun `load by coords - network error`() = runTest {
